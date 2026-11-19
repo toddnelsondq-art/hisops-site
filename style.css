@@ -1,19 +1,33 @@
-:root{--blue:#1E5AA8;--ink:#0F2540;--muted:#4A5D75;--ground:#EAF2FB}
+/* hisops.com: same colors and font as the HIS OPS app (app/next/next.css). */
+:root{--navy:#082852;--navy-2:#16365C;--blue:#1F5CA8;--red:#E21A2D;--ground:#C3D5EB;--soft:#EEF2F7;--line:#DCE5F0;--ink:#082852;--muted:#4A5B70;--shadow:0 1px 2px rgba(8,40,82,.10),0 8px 20px rgba(8,40,82,.10)}
 *{box-sizing:border-box}
-body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
-header{background:var(--blue);color:#fff}
+body{margin:0;font-family:"Plus Jakarta Sans","Segoe UI",system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--soft);line-height:1.6}
+header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;border-bottom:4px solid var(--red)}
 .wrap{max-width:860px;margin:0 auto;padding:0 24px}
-nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:18px 0}
-nav a{color:#fff;text-decoration:none;font-weight:600;margin-left:18px}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:16px 0}
+nav a{color:#fff;text-decoration:none;font-weight:600;margin-left:18px;opacity:.92}
+nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
 nav a:first-child{margin-left:0}
-.brand{font-weight:800;font-size:20px;letter-spacing:.01em}
-.hero{padding:40px 0 56px}
-.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 12px}
-.hero p{font-size:18px;margin:0;max-width:640px}
-main{padding:40px 0 56px}
-h2{font-size:24px;margin:32px 0 8px}
-h3{font-size:18px;margin:24px 0 6px}
+.brand{display:inline-flex;align-items:center;gap:12px;font-weight:800;font-size:20px;letter-spacing:.01em;opacity:1}
+.brand img{height:48px;width:48px;display:block}
+.hero{padding:36px 0 52px}
+.hero::after{content:"";display:block;clear:both}
+.hero-logo{float:right;width:150px;height:150px;margin:0 0 12px 24px;filter:drop-shadow(0 10px 24px rgba(0,0,0,.35))}
+.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 12px;font-weight:800}
+.hero p{font-size:18px;margin:0;max-width:640px;color:#DCE7F5}
+.hero p:first-of-type{color:#8FB8E8}
+main{padding:36px 24px 56px;margin-top:28px;margin-bottom:28px;background:#fff;border-radius:18px;box-shadow:var(--shadow)}
+main h1{font-size:30px;line-height:1.2;margin:4px 0 8px;font-weight:800}
+h2{font-size:22px;margin:30px 0 8px;font-weight:800;color:var(--navy)}
+h2:first-child{margin-top:0}
+h3{font-size:18px;margin:22px 0 6px}
 a{color:var(--blue)}
-.card{background:var(--ground);border-radius:14px;padding:20px 22px;margin:16px 0}
-footer{border-top:1px solid #DCE6F2;color:var(--muted);font-size:14px;padding:24px 0 40px}
+a:hover{color:var(--navy)}
+.card{background:var(--soft);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:14px;padding:18px 22px;margin:16px 0}
+footer{color:var(--muted);font-size:14px;padding:8px 0 40px}
 footer a{color:var(--muted);margin-right:16px}
+@media (max-width:640px){
+  main{margin:16px 12px;padding:24px 18px;border-radius:14px}
+  nav a{margin-left:12px}
+  .hero-logo{width:96px;height:96px;margin-left:16px}
+}
