@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#C8102E">
+<title>DQ Hub Trivia</title>
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Trivia">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="trivia.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="top-row">
+      <button type="button" class="back" id="back" aria-label="Back to categories" hidden>&#8592;</button>
+      <div class="titles">
+        <div class="kicker" id="kicker">DQ Hub</div>
+        <h1 id="headline">Trivia</h1>
+      </div>
+    </div>
+  </header>
+  <main class="body" id="main" aria-live="polite"></main>
+</div>
+<script src="trivia.js"></script>
+</body>
+</html>

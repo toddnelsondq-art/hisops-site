@@ -1,0 +1,1491 @@
+[
+ {
+  "name": "Facility",
+  "letter": "F",
+  "blurb": "Drive-thru flow and Next Gen restaurant designs",
+  "qs": [
+   {
+    "t": "A car has just ordered, and the next fan needs to reach the speaker. According to DQ's drive-thru guide, how many cars should fit between the menu board and the pickup window?",
+    "a": "5-6 cars",
+    "n": "",
+    "h": "Accept five, six, or the range.",
+    "o": [
+     "2-3 cars",
+     "5-6 cars",
+     "8-9 cars"
+    ],
+    "c": 1
+   },
+   {
+    "t": "One fan is waiting on a large order while the next three orders are ready. How many pull-forward spaces does DQ's guide call for?",
+    "a": "Two",
+    "n": "",
+    "h": "",
+    "o": [
+     "One",
+     "Two",
+     "Four"
+    ],
+    "c": 1
+   },
+   {
+    "t": "When a restaurant operates two drive-thru windows, what job should move to the first window so the second-window crew can focus on handing out orders?",
+    "a": "Taking payment",
+    "n": "",
+    "h": "",
+    "o": [
+     "Taking payment",
+     "Making Blizzards",
+     "Bagging food"
+    ],
+    "c": 0
+   },
+   {
+    "t": "According to the guide, where does a car typically spend the most time in the drive-thru?",
+    "a": "At the menu board",
+    "n": "While the fan places the order.",
+    "h": "",
+    "o": [
+     "At the pickup window",
+     "At the menu board",
+     "Waiting to enter the lane"
+    ],
+    "c": 1
+   },
+   {
+    "t": "A franchisee wants to add a second order point. Before drawing up plans, which local authority does the Hub tell them to check with?",
+    "a": "The city",
+    "n": "Or the local permitting authority.",
+    "h": "",
+    "o": [
+     "The state health department",
+     "DQ corporate",
+     "The city"
+    ],
+    "c": 2
+   },
+   {
+    "t": "The Next Gen restaurant plans have names like Core 34 and Core 46. What does the number tell you about the restaurant?",
+    "a": "Seating capacity",
+    "n": "The plans list 34 and 46 seats.",
+    "h": "",
+    "o": [
+     "Building square footage",
+     "Seating capacity",
+     "Year the plan was released"
+    ],
+    "c": 1
+   },
+   {
+    "t": "A franchisee moves from a Core 34 design to a Core 46. How much extra building space buys those 12 additional seats?",
+    "a": "62 square feet",
+    "n": "Core 34 is 1,946 sq. ft. and Core 46 is 2,008.",
+    "h": "",
+    "o": [
+     "62 square feet",
+     "162 square feet",
+     "262 square feet"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Which design calls for a larger site: Core 34, Core 46, or do they call for the same acreage?",
+    "a": "The same acreage",
+    "n": "Both list a 0.74-acre site.",
+    "h": "",
+    "o": [
+     "Core 34",
+     "Core 46",
+     "The same acreage"
+    ],
+    "c": 2
+   },
+   {
+    "t": "A Core 46 seats 46 fans. How many parking spaces does its plan call for?",
+    "a": "34 parking spaces",
+    "n": "",
+    "h": "",
+    "o": [
+     "27",
+     "34",
+     "46"
+    ],
+    "c": 1
+   },
+   {
+    "t": "The Core 34 plan lists 27 parking spaces as the minimum. How many does it call practical?",
+    "a": "37 practical spaces",
+    "n": "",
+    "h": "",
+    "o": [
+     "32",
+     "37",
+     "42"
+    ],
+    "c": 1
+   },
+   {
+    "t": "What is the exact building size, in square feet, of a Core 46?",
+    "a": "2,008 square feet",
+    "n": "",
+    "h": "Tiebreaker-style: closest guess wins.",
+    "o": [
+     "1,946 square feet",
+     "2,008 square feet",
+     "2,262 square feet"
+    ],
+    "c": 1
+   },
+   {
+    "t": "A franchisee has found a buyer for their store. According to the Hub, roughly how long does the transfer process usually take before DQ can approve it?",
+    "a": "About six months",
+    "n": "The buyer has to finish training and facility requirements first.",
+    "h": "",
+    "o": [
+     "About six weeks",
+     "About a year",
+     "About six months"
+    ],
+    "c": 2
+   },
+   {
+    "t": "The Next Gen food designs include Core 34 and Core 46. What is the third food design listed next to them?",
+    "a": "Core 46A",
+    "n": "",
+    "h": "",
+    "o": [
+     "Core 46A",
+     "Core 34X",
+     "Core 58"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Older DQ Treat store designs include the Flat Top and one design named after a farm building. What is it?",
+    "a": "The Barn",
+    "n": "",
+    "h": "",
+    "o": [
+     "The Silo",
+     "The Farmhouse",
+     "The Barn"
+    ],
+    "c": 2
+   },
+   {
+    "t": "One of the prior DQ food store designs is named after a state. Which one?",
+    "a": "Texas Canopy",
+    "n": "The others include Classic, Mansard and Current Image.",
+    "h": "",
+    "o": [
+     "Ohio Classic",
+     "Florida Patio",
+     "Texas Canopy"
+    ],
+    "c": 2
+   },
+   {
+    "t": "The Hub's exterior design elements include one oversized item you'd normally use to eat a Blizzard. What is it?",
+    "a": "The Building Spoon",
+    "n": "",
+    "h": "",
+    "o": [
+     "The Neon Cherry",
+     "The Rooftop Cone",
+     "The Building Spoon"
+    ],
+    "c": 2
+   }
+  ]
+ },
+ {
+  "name": "Products",
+  "letter": "P",
+  "blurb": "Stackburger builds, Blizzards, treats and the menu",
+  "qs": [
+   {
+    "t": "A fan takes a spoonful from the very center of a Royal New York Cheesecake Blizzard. What flavor do they find?",
+    "a": "Strawberry",
+    "n": "",
+    "h": "",
+    "o": [
+     "Caramel",
+     "Peanut butter",
+     "Strawberry"
+    ],
+    "c": 2
+   },
+   {
+    "t": "What goes in the center of a Royal Ultimate Choco Brownie Blizzard? Say whether it goes in hot or cold.",
+    "a": "Cold fudge",
+    "n": "",
+    "h": "For full credit, they must say hot or cold.",
+    "o": [
+     "Hot fudge",
+     "Cold fudge",
+     "Cold caramel"
+    ],
+    "c": 1
+   },
+   {
+    "t": "The 2026 soft serve quality guide uses a mini cup to check how much air has been incorporated into the soft serve. What's the one-word industry term for that measurement?",
+    "a": "Overrun",
+    "n": "",
+    "h": "",
+    "o": [
+     "Fill rate",
+     "Drawdown",
+     "Overrun"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Of the Dilly Bar, Buster Bar, and DQ Sandwich, which one has a non-dairy version listed in the Hub?",
+    "a": "Dilly Bar",
+    "n": "",
+    "h": "",
+    "o": [
+     "Dilly Bar",
+     "Buster Bar",
+     "DQ Sandwich"
+    ],
+    "c": 0
+   },
+   {
+    "t": "DQ puts two classics in its Royal Treat category. One is the Banana Split. What's the other?",
+    "a": "Peanut Buster Parfait",
+    "n": "",
+    "h": "",
+    "o": [
+     "Chocolate Dipped Cone",
+     "Peanut Buster Parfait",
+     "Misty Slush"
+    ],
+    "c": 1
+   },
+   {
+    "t": "A fan remembers ordering a Caramel Brownie Cupfection but forgets the candy bar in its name. Which candy bar was it?",
+    "a": "HEATH",
+    "n": "",
+    "h": "",
+    "o": [
+     "SNICKERS",
+     "Butterfinger",
+     "HEATH"
+    ],
+    "c": 2
+   },
+   {
+    "t": "One DQ Coffee Cooler pairs mocha with a flavor you might associate with a campfire. What is that flavor?",
+    "a": "Toasted marshmallow",
+    "n": "",
+    "h": "",
+    "o": [
+     "Pumpkin spice",
+     "Toasted marshmallow",
+     "Salted caramel"
+    ],
+    "c": 1
+   },
+   {
+    "t": "Bubble Brew and Pink Potion sound like competing Halloween drinks. What DQ beverage name do they share?",
+    "a": "DQ Sparkler",
+    "n": "",
+    "h": "",
+    "o": [
+     "DQ Sparkler",
+     "Arctic Rush",
+     "Misty Slush"
+    ],
+    "c": 0
+   },
+   {
+    "t": "A decorator gets an order for a Blizzard Cupid Heart Cake. Which flavor does the Hub list for that cake?",
+    "a": "Dipped Strawberry Cheesecake",
+    "n": "",
+    "h": "",
+    "o": [
+     "Dipped Strawberry Cheesecake",
+     "Chocolate Cherry Brownie",
+     "Raspberry Truffle"
+    ],
+    "c": 0
+   },
+   {
+    "t": "In the Products menu's TCF Addendum, tacos share the spotlight with one other food. What is it?",
+    "a": "Steak fingers",
+    "n": "",
+    "h": "",
+    "o": [
+     "Chicken strips",
+     "Onion rings",
+     "Steak fingers"
+    ],
+    "c": 2
+   },
+   {
+    "t": "The Cupid Heart Cake and the Mini Blizzard Treat Heart Cake have different flavors. What is the full flavor name of the mini?",
+    "a": "Double Fudge Cookie Dough",
+    "n": "",
+    "h": "",
+    "o": [
+     "Brownie Batter Truffle",
+     "Chocolate Chip Cookie Dough Cheesecake",
+     "Double Fudge Cookie Dough"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Catering Chicken Strip Party Platters come in 25, 50 and 75 count. What is the largest size?",
+    "a": "100 count",
+    "n": "",
+    "h": "",
+    "o": [
+     "150 count",
+     "100 count",
+     "90 count"
+    ],
+    "c": 1
+   },
+   {
+    "t": "Catering offers a Basket of Fries and a Basket of Onion Rings. What is the third Basket of Sides?",
+    "a": "Cheese curds",
+    "n": "",
+    "h": "",
+    "o": [
+     "Mozzarella sticks",
+     "Tater tots",
+     "Cheese curds"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Catering party platters come in Original, Mixed, or one spicy strip flavor. What is the spicy one called?",
+    "a": "FlameThrower",
+    "n": "",
+    "h": "",
+    "o": [
+     "Blazin' Buffalo",
+     "Firecracker",
+     "FlameThrower"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Building an Original Cheeseburger Stackburger: the toasted heel is down and the first patty is on it. What goes on next?",
+    "a": "A slice of Sharp American cheese",
+    "n": "",
+    "h": "",
+    "o": [
+     "The ketchup",
+     "A slice of Sharp American cheese",
+     "The pickles"
+    ],
+    "c": 1
+   },
+   {
+    "t": "On an Original Cheeseburger double, how are the patties and cheese stacked?",
+    "a": "Alternating: patty, cheese, patty, cheese",
+    "n": "",
+    "h": "",
+    "o": [
+     "Both patties, then both cheese slices",
+     "Alternating: patty, cheese, patty, cheese",
+     "Cheese, both patties, then cheese"
+    ],
+    "c": 1
+   },
+   {
+    "t": "On an Original Cheeseburger, do the pickles, ketchup and mustard go on before or after the boost oven? And do they go on the crown or the heel?",
+    "a": "After boosting, on the crown",
+    "n": "",
+    "h": "They need both parts for full credit.",
+    "o": [
+     "Before boosting, on the heel",
+     "Before boosting, on the crown",
+     "After boosting, on the crown"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Put the Original Cheeseburger's crown toppings in order: ketchup, mustard and pickles. Which goes on first?",
+    "a": "Pickles, then ketchup, then mustard",
+    "n": "",
+    "h": "",
+    "o": [
+     "Ketchup, mustard, then pickles",
+     "Pickles, ketchup, then mustard",
+     "Mustard, ketchup, then pickles"
+    ],
+    "c": 1
+   },
+   {
+    "t": "How many pickle slices go on an Original Cheeseburger? Is it more on a triple?",
+    "a": "4, the same on a single, double or triple",
+    "n": "",
+    "h": "They need both parts for full credit.",
+    "o": [
+     "2 per patty",
+     "4 on every size",
+     "4 on a single, 6 on a triple"
+    ],
+    "c": 1
+   },
+   {
+    "t": "The ketchup portioner for the Original Cheeseburger has a colored collar. What color is it?",
+    "a": "Red",
+    "n": "",
+    "h": "",
+    "o": [
+     "Green",
+     "Yellow",
+     "Red"
+    ],
+    "c": 2
+   },
+   {
+    "t": "The Original Cheeseburger Stackburger double is a 1/3 lb. burger. How much beef is in the triple?",
+    "a": "1/2 lb.",
+    "n": "",
+    "h": "",
+    "o": [
+     "1/2 lb.",
+     "2/3 lb.",
+     "3/4 lb."
+    ],
+    "c": 0
+   },
+   {
+    "t": "Burgers go into the boost oven on a transfer tray. What should the tray be lined with?",
+    "a": "Fresh parchment paper",
+    "n": "Never the sandwich wrap. Parchment keeps the heel from getting soggy.",
+    "h": "",
+    "o": [
+     "Fresh parchment paper",
+     "The sandwich wrap",
+     "Nothing, straight on the tray"
+    ],
+    "c": 0
+   },
+   {
+    "t": "A wrapped Original Cheeseburger is marked with a grease pen. What does a 'T' mean?",
+    "a": "Triple",
+    "n": "S = single, D = double, T = triple.",
+    "h": "",
+    "o": [
+     "To-go",
+     "Triple",
+     "Toasted"
+    ],
+    "c": 1
+   },
+   {
+    "t": "What is the target time to build, boost, wrap and serve an Original Cheeseburger triple?",
+    "a": "About 1 minute 5 seconds",
+    "n": "Single 0:50, double 0:55.",
+    "h": "Closest guess wins.",
+    "o": [
+     "About 45 seconds",
+     "About 1 minute 30 seconds",
+     "About 1 minute 5 seconds"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Patties from a chain broiler can be held up to 20 minutes. How long can clamshell grill patties be held?",
+    "a": "10 minutes",
+    "n": "",
+    "h": "",
+    "o": [
+     "5 minutes",
+     "10 minutes",
+     "20 minutes"
+    ],
+    "c": 1
+   },
+   {
+    "t": "The Cheese Deluxe Stackburger gets two kinds of cheese. Which two?",
+    "a": "Sharp American and White Cheddar",
+    "n": "",
+    "h": "",
+    "o": [
+     "White Cheddar and Swiss",
+     "Sharp American and Pepper Jack",
+     "Sharp American and White Cheddar"
+    ],
+    "c": 2
+   },
+   {
+    "t": "On a single Cheese Deluxe, which cheese goes directly on the patty?",
+    "a": "Sharp American",
+    "n": "The White Cheddar goes on top of the American.",
+    "h": "",
+    "o": [
+     "White Cheddar",
+     "Sharp American",
+     "Pepper Jack"
+    ],
+    "c": 1
+   },
+   {
+    "t": "Build a Cheese Deluxe double from the heel up. What's the order?",
+    "a": "Patty, Sharp American, patty, White Cheddar",
+    "n": "",
+    "h": "",
+    "o": [
+     "Patty, White Cheddar, patty, Sharp American",
+     "Patty, Sharp American, patty, White Cheddar",
+     "Patty, patty, Sharp American, White Cheddar"
+    ],
+    "c": 1
+   },
+   {
+    "t": "Ketchup is one sauce on the Cheese Deluxe. What is the other?",
+    "a": "Mayo",
+    "n": "1/4 wt. oz.",
+    "h": "",
+    "o": [
+     "Mustard",
+     "Ranch",
+     "Mayo"
+    ],
+    "c": 2
+   },
+   {
+    "t": "On a Cheese Deluxe, which after-boost topping goes on first, right on top of the cheese?",
+    "a": "Two onion slices",
+    "n": "Then tomato, lettuce, mayo, ketchup and 4 pickles, then the crown.",
+    "h": "",
+    "o": [
+     "The pickles",
+     "Two onion slices",
+     "Lettuce"
+    ],
+    "c": 1
+   },
+   {
+    "t": "On a Bacon Cheese Deluxe, where does the bacon go: before or after the boost oven?",
+    "a": "Before boosting, on top of the cheese",
+    "n": "4 half strips on every size.",
+    "h": "",
+    "o": [
+     "After boosting, on top of the onions",
+     "Before boosting, on top of the cheese",
+     "After boosting, under the crown"
+    ],
+    "c": 1
+   },
+   {
+    "t": "How many cheese slices go on a Cheese Deluxe triple?",
+    "a": "Three: two Sharp American and one White Cheddar",
+    "n": "",
+    "h": "",
+    "o": [
+     "Two",
+     "Three",
+     "Four"
+    ],
+    "c": 1
+   },
+   {
+    "t": "Which sauce goes straight on the heel of a Backyard Bacon Ranch Stackburger?",
+    "a": "Honey BBQ sauce",
+    "n": "",
+    "h": "",
+    "o": [
+     "Honey BBQ sauce",
+     "Ranch dressing",
+     "FlameThrower sauce"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Which two toppings go on a Backyard Bacon Ranch after boosting?",
+    "a": "Two breaded onion rings and ranch dressing",
+    "n": "",
+    "h": "",
+    "o": [
+     "Lettuce and tomato",
+     "Bacon and ranch dressing",
+     "Two breaded onion rings and ranch dressing"
+    ],
+    "c": 2
+   },
+   {
+    "t": "What cheese goes on the Backyard Bacon Ranch Stackburger?",
+    "a": "White Cheddar",
+    "n": "One slice per patty.",
+    "h": "",
+    "o": [
+     "Pepper Jack",
+     "Sharp American",
+     "White Cheddar"
+    ],
+    "c": 2
+   },
+   {
+    "t": "FlameThrower sauce goes on a FlameThrower Stackburger in how many places?",
+    "a": "Two: on the heel and under the crown",
+    "n": "1/3 wt. oz. each.",
+    "h": "",
+    "o": [
+     "One, on the heel",
+     "One, under the crown",
+     "Two: on the heel and under the crown"
+    ],
+    "c": 2
+   },
+   {
+    "t": "What cheese and what bacon go on the FlameThrower Stackburger?",
+    "a": "Pepper Jack and jalapeño bacon",
+    "n": "",
+    "h": "They need both parts for full credit.",
+    "o": [
+     "White Cheddar and jalapeño bacon",
+     "Pepper Jack and jalapeño bacon",
+     "Sharp American and regular bacon"
+    ],
+    "c": 1
+   },
+   {
+    "t": "On a FlameThrower, which toppings go on after the boost oven?",
+    "a": "Tomato, lettuce and FlameThrower sauce",
+    "n": "",
+    "h": "",
+    "o": [
+     "Jalapeño bacon and Pepper Jack",
+     "Pickles and onions",
+     "Tomato, lettuce and FlameThrower sauce"
+    ],
+    "c": 2
+   },
+   {
+    "t": "The FlameThrower sauce portioner has a colored collar. What color is it?",
+    "a": "Green",
+    "n": "Ketchup and mayo are red. Honey BBQ and ranch are pink.",
+    "h": "",
+    "o": [
+     "Green",
+     "Red",
+     "Pink"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Which Stackburger gets breaded onion rings?",
+    "a": "Backyard Bacon Ranch",
+    "n": "",
+    "h": "",
+    "o": [
+     "FlameThrower",
+     "Bacon Cheese Deluxe",
+     "Backyard Bacon Ranch"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Cheese Deluxe, Bacon Cheese Deluxe, FlameThrower and Backyard Bacon Ranch singles are wrapped. How are their doubles and triples served?",
+    "a": "In a clamshell",
+    "n": "Original Cheeseburger doubles and triples stay wrapped.",
+    "h": "",
+    "o": [
+     "In a boat",
+     "Wrapped",
+     "In a clamshell"
+    ],
+    "c": 2
+   }
+  ]
+ },
+ {
+  "name": "Marketing",
+  "letter": "M",
+  "blurb": "Local store kits, mailers, POP and print",
+  "qs": [
+   {
+    "t": "Which baseball team, famous for turning games into a show, has its own DQ local store marketing kit?",
+    "a": "Savannah Bananas",
+    "n": "",
+    "h": "",
+    "o": [
+     "Durham Bulls",
+     "Savannah Bananas",
+     "Chicago Cubs"
+    ],
+    "c": 1
+   },
+   {
+    "t": "A franchisee has the artwork and needs DQ's designated local print partner. Which company should they call?",
+    "a": "The Bernard Group",
+    "n": "",
+    "h": "",
+    "o": [
+     "The Bernard Group",
+     "Sterling Print Co.",
+     "Local Print Works"
+    ],
+    "c": 0
+   },
+   {
+    "t": "A local reporter calls about a DQ community event. Which resource in the Engage Your Community section would you reach for?",
+    "a": "Local PR Playbook",
+    "n": "",
+    "h": "",
+    "o": [
+     "Brand Source",
+     "Local PR Playbook",
+     "Happy Hour LSM Kit"
+    ],
+    "c": 1
+   },
+   {
+    "t": "A store wants to bring fans in during a slow afternoon. Which kit in Grow Sales & Traffic is built around promoting a particular time of day?",
+    "a": "Happy Hour LSM Kit",
+    "n": "",
+    "h": "",
+    "o": [
+     "Catering LSM Kit",
+     "Local PR Playbook",
+     "Happy Hour LSM Kit"
+    ],
+    "c": 2
+   },
+   {
+    "t": "DQ groups its local marketing kits by purpose. Where does the Catering LSM Kit live?",
+    "a": "Engage Your Community",
+    "n": "",
+    "h": "",
+    "o": [
+     "Grow Sales & Traffic",
+     "Engage Your Community",
+     "Promotional Features"
+    ],
+    "c": 1
+   },
+   {
+    "t": "A store needs approved digital artwork before it can send anything to the printer. What is the name of DQ's asset library?",
+    "a": "Brand Source",
+    "n": "",
+    "h": "",
+    "o": [
+     "DQ Asset Hub",
+     "Creative Central",
+     "Brand Source"
+    ],
+    "c": 2
+   },
+   {
+    "t": "DQ sends coupons to homes through its FSI mailer program. What does FSI stand for?",
+    "a": "Free Standing Insert",
+    "n": "",
+    "h": "",
+    "o": [
+     "Free Standing Insert",
+     "Fan Savings Initiative",
+     "Featured Store Item"
+    ],
+    "c": 0
+   },
+   {
+    "t": "A store's point-of-purchase (POP) kit shows up damaged. Which company should they call?",
+    "a": "The Imagine Group",
+    "n": "",
+    "h": "",
+    "o": [
+     "Red Ribbon",
+     "The Bernard Group",
+     "The Imagine Group"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Which local store marketing kit is built around celebrating kids who read?",
+    "a": "Reading Recognition Kit",
+    "n": "",
+    "h": "",
+    "o": [
+     "Reading Recognition Kit",
+     "Book Club Kit",
+     "Story Time Kit"
+    ],
+    "c": 0
+   },
+   {
+    "t": "The Grow Sales & Traffic kits include a Meal Deal Kit with a price in its name. What is that price?",
+    "a": "$7",
+    "n": "",
+    "h": "",
+    "o": [
+     "$5",
+     "$7",
+     "$10"
+    ],
+    "c": 1
+   }
+  ]
+ },
+ {
+  "name": "Operations",
+  "letter": "O",
+  "blurb": "CORE, PRIDE checks, service and delivery",
+  "qs": [
+   {
+    "t": "DQ's CORE program is run by its field operations team. What does CORE stand for?",
+    "a": "Consistent Operations Representing Excellence",
+    "n": "",
+    "h": "Accept something close, like Consistent Operations ... Excellence.",
+    "o": [
+     "Consistent Operations Representing Excellence",
+     "Core Operating Readiness Exam",
+     "Customer Operations Review & Evaluation"
+    ],
+    "c": 0
+   },
+   {
+    "t": "How many times a year does each restaurant get a CORE visit?",
+    "a": "Twice a year",
+    "n": "",
+    "h": "",
+    "o": [
+     "Twice",
+     "Once",
+     "Four times"
+    ],
+    "c": 0
+   },
+   {
+    "t": "CORE supports a DQ ambition to deliver great experiences for every guest, every time. What is that ambition called?",
+    "a": "DQ 10x30",
+    "n": "",
+    "h": "",
+    "o": [
+     "Fan First 2030",
+     "Vision 100",
+     "DQ 10x30"
+    ],
+    "c": 2
+   },
+   {
+    "t": "During a CORE visit, the franchisee and Business Consultant write action plans together. What kind of goals does the Hub say to write?",
+    "a": "SMART goals",
+    "n": "",
+    "h": "",
+    "o": [
+     "SMART goals",
+     "Stretch goals",
+     "Quarterly OKRs"
+    ],
+    "c": 0
+   },
+   {
+    "t": "The three PRIDE Checks are Cleanliness, Facility and one more. What is the third?",
+    "a": "Food Safety",
+    "n": "",
+    "h": "",
+    "o": [
+     "Food Safety",
+     "Fan Feedback",
+     "Speed of Service"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Which company's product matrix does the Hub link for Cleanliness PRIDE solutions?",
+    "a": "Ecolab",
+    "n": "",
+    "h": "",
+    "o": [
+     "3M",
+     "Sysco",
+     "Ecolab"
+    ],
+    "c": 2
+   },
+   {
+    "t": "A Fan Feedback guide explains why a store should collect a minimum number of survey responses. What number does it say is best?",
+    "a": "30 or more",
+    "n": "The guide is called 'Why 30+ Is Best.'",
+    "h": "",
+    "o": [
+     "100 or more",
+     "10 or more",
+     "30 or more"
+    ],
+    "c": 2
+   },
+   {
+    "t": "A fan had a bad visit. Which cards in the Service job aids help the crew fix it on the spot?",
+    "a": "Make It Right cards",
+    "n": "",
+    "h": "",
+    "o": [
+     "Make It Right cards",
+     "Fan Rescue cards",
+     "Second Chance cards"
+    ],
+    "c": 0
+   },
+   {
+    "t": "The Service page has crew training cards for winning back an upset fan. They're named with a five-letter acronym. What is it?",
+    "a": "BLAST",
+    "n": "",
+    "h": "",
+    "o": [
+     "CARES",
+     "SMILE",
+     "BLAST"
+    ],
+    "c": 2
+   },
+   {
+    "t": "The Operations section has a COGS Action Tool. What does COGS stand for?",
+    "a": "Cost of Goods Sold",
+    "n": "",
+    "h": "",
+    "o": [
+     "Cost of Gross Sales",
+     "Count of Goods Stocked",
+     "Cost of Goods Sold"
+    ],
+    "c": 2
+   },
+   {
+    "t": "A delivery order never fired. How soon does the Hub say to open a ticket?",
+    "a": "Within 24 hours",
+    "n": "",
+    "h": "",
+    "o": [
+     "Within 7 days",
+     "Within 24 hours",
+     "Within 1 hour"
+    ],
+    "c": 1
+   },
+   {
+    "t": "To start third-party delivery, a store completes an approval curriculum on the DQ Learning Link. How many courses does it have?",
+    "a": "11 courses",
+    "n": "The last course has the sign-up steps.",
+    "h": "",
+    "o": [
+     "11",
+     "3",
+     "7"
+    ],
+    "c": 0
+   },
+   {
+    "t": "The main Shift Leadership guide is named after two colors. Which two?",
+    "a": "Red and Green",
+    "n": "The Red / Green Book.",
+    "h": "",
+    "o": [
+     "Black and White",
+     "Blue and Gold",
+     "Red and Green"
+    ],
+    "c": 2
+   },
+   {
+    "t": "DQ Delivers Direct has an exclusive Blizzard Treat Meal Deal. What is its price?",
+    "a": "$9",
+    "n": "",
+    "h": "",
+    "o": [
+     "$5",
+     "$7",
+     "$9"
+    ],
+    "c": 2
+   }
+  ]
+ },
+ {
+  "name": "Staffing & Training",
+  "letter": "S",
+  "blurb": "Recruiting, retention, manager and crew training",
+  "qs": [
+   {
+    "t": "What is the DQ system's dedicated recruiting and talent management partner?",
+    "a": "talentReef",
+    "n": "",
+    "h": "",
+    "o": [
+     "talentReef",
+     "Indeed Flex",
+     "Snagajob"
+    ],
+    "c": 0
+   },
+   {
+    "t": "The Hub says talentReef has more than how many sites under contract?",
+    "a": "More than 70,000",
+    "n": "",
+    "h": "",
+    "o": [
+     "700,000",
+     "7,000",
+     "70,000"
+    ],
+    "c": 2
+   },
+   {
+    "t": "To 'Stop the Drop' of applicants, the Hub suggests shortening part of the talentReef application. Which part?",
+    "a": "The Posi-Fit questionnaire",
+    "n": "",
+    "h": "",
+    "o": [
+     "The background check",
+     "The video interview",
+     "The Posi-Fit questionnaire"
+    ],
+    "c": 2
+   },
+   {
+    "t": "The Staffing page promotes a new guide with a catchy name about hiring and holding on to people. What is it called?",
+    "a": "Catch 'Em and Keep 'Em",
+    "n": "",
+    "h": "",
+    "o": [
+     "Hire Right, Stay Bright",
+     "Catch 'Em and Keep 'Em",
+     "Recruit, Retain, Repeat"
+    ],
+    "c": 1
+   },
+   {
+    "t": "Team members get DQ Learning Link access through a tool called MMT. What does MMT stand for?",
+    "a": "Manage My Team",
+    "n": "",
+    "h": "",
+    "o": [
+     "Manage My Team",
+     "Monthly Manager Tracker",
+     "Main Menu Tool"
+    ],
+    "c": 0
+   },
+   {
+    "t": "What does DQLL stand for?",
+    "a": "DQ Learning Link",
+    "n": "",
+    "h": "",
+    "o": [
+     "DQ Local Library",
+     "DQ Learning Link",
+     "DQ Leadership Ladder"
+    ],
+    "c": 1
+   },
+   {
+    "t": "DQ's fast-track program for new managers goes by AMDP. What does it stand for?",
+    "a": "Accelerated Manager Development Program",
+    "n": "",
+    "h": "Accept close wording.",
+    "o": [
+     "Annual Manager Day Program",
+     "Accelerated Manager Development Program",
+     "Advanced Multi-unit Director Plan"
+    ],
+    "c": 1
+   },
+   {
+    "t": "Manager trainees can do in-restaurant training at a CTL. What does CTL stand for?",
+    "a": "Certified Training Location",
+    "n": "",
+    "h": "",
+    "o": [
+     "Central Training Lodge",
+     "Certified Training Location",
+     "Crew Training Lab"
+    ],
+    "c": 1
+   },
+   {
+    "t": "Which company's website does the Hub link to for approved DQ uniforms?",
+    "a": "Red Ribbon",
+    "n": "",
+    "h": "",
+    "o": [
+     "Red Ribbon",
+     "Aramark",
+     "Cintas"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Which food safety certification website does the Hub link managers to?",
+    "a": "ServSafe",
+    "n": "",
+    "h": "",
+    "o": [
+     "ServSafe",
+     "FoodGuard",
+     "SafeServe Pro"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Crew training splits Blizzard making into three positions: Blizzard Pull, Blizzard Topper, and what?",
+    "a": "Blizzard Blend",
+    "n": "",
+    "h": "",
+    "o": [
+     "Blizzard Cup",
+     "Blizzard Blend",
+     "Blizzard Flip"
+    ],
+    "c": 1
+   }
+  ]
+ },
+ {
+  "name": "Equipment",
+  "letter": "E",
+  "blurb": "Approved equipment, maintenance and support",
+  "qs": [
+   {
+    "t": "Frymaster and Pitco are two approved fryer brands. What is the third brand on DQ's approved equipment list?",
+    "a": "Henny Penny",
+    "n": "",
+    "h": "",
+    "o": [
+     "Henny Penny",
+     "Hobart",
+     "Vulcan"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Taylor and Stoelting make approved soft serve freezers. Which brand is the third?",
+    "a": "Electro Freeze",
+    "n": "",
+    "h": "",
+    "o": [
+     "Spaceman",
+     "Frymaster",
+     "Electro Freeze"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Remote mix pump soft serve setups are only allowed for a limited time. After that, stores need cab-style soft serve freezers. When is the cutoff?",
+    "a": "December 2028",
+    "n": "",
+    "h": "",
+    "o": [
+     "December 2030",
+     "December 2028",
+     "December 2026"
+    ],
+    "c": 1
+   },
+   {
+    "t": "Two of the approved Blizzard machines, including the Hands-Free Blizzard Machine, come from HBC. What does HBC stand for?",
+    "a": "Hamilton Beach Commercial",
+    "n": "",
+    "h": "",
+    "o": [
+     "Heavy Blend Company",
+     "Hobart Beverage Corp",
+     "Hamilton Beach Commercial"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Chill label printers print a label for every chill item served in a cup. How many are approved per store?",
+    "a": "Two",
+    "n": "",
+    "h": "",
+    "o": [
+     "Two",
+     "One",
+     "Four"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Manitowoc and Scotsman make approved cube ice machines. Which brand is the third?",
+    "a": "Ice Tro",
+    "n": "",
+    "h": "",
+    "o": [
+     "Ice Tro",
+     "Follett",
+     "Hoshizaki"
+    ],
+    "c": 0
+   },
+   {
+    "t": "The Thermapen and Thermopop digital thermometers on the approved list come from which brand?",
+    "a": "ThermoWorks",
+    "n": "",
+    "h": "",
+    "o": [
+     "ThermoWorks",
+     "Polder",
+     "OXO"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Which brand makes the approved blenders and blending stations?",
+    "a": "Vitamix",
+    "n": "",
+    "h": "",
+    "o": [
+     "Vitamix",
+     "Ninja",
+     "Blendtec"
+    ],
+    "c": 0
+   },
+   {
+    "t": "The Waring heavy-duty pop-up toaster is approved for only one kind of bread. Which one?",
+    "a": "Texas Toast",
+    "n": "",
+    "h": "",
+    "o": [
+     "Texas Toast",
+     "Burger buns",
+     "English muffins"
+    ],
+    "c": 0
+   },
+   {
+    "t": "In the Next Gen Kitchen, Duke's fry holding station (the fry dump) goes by a crunchy nickname. What is it?",
+    "a": "The DQ Crispy Station",
+    "n": "",
+    "h": "",
+    "o": [
+     "The Fry Hub",
+     "The Golden Zone",
+     "The DQ Crispy Station"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Hydra Rinse shows up on the approved list several times. What is it?",
+    "a": "A clean-in-place system for soft serve freezers",
+    "n": "",
+    "h": "",
+    "o": [
+     "An ice machine sanitizer",
+     "A clean-in-place system for soft serve freezers",
+     "A Blizzard cup rinser"
+    ],
+    "c": 1
+   },
+   {
+    "t": "Cake decorators can use an approved projector to trace designs onto cakes. Which brand is it?",
+    "a": "KopyKake",
+    "n": "",
+    "h": "",
+    "o": [
+     "CakeCast",
+     "Edible Vision",
+     "KopyKake"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Most of the approved fudge warmers, fudge pumps and topping jars come from one company. Which?",
+    "a": "Server Products",
+    "n": "",
+    "h": "",
+    "o": [
+     "Server Products",
+     "Vollrath",
+     "Cambro"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Approved boosting ovens come from Menumaster (Amana) and one other brand. Which?",
+    "a": "Sharp",
+    "n": "",
+    "h": "",
+    "o": [
+     "Sharp",
+     "GE",
+     "Panasonic"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Tennant's i-Mop is one approved floor scrubber. The other is a robot from which company?",
+    "a": "CenoBots",
+    "n": "The CenoBots X2.",
+    "h": "",
+    "o": [
+     "CenoBots",
+     "Roomba",
+     "Brain Corp"
+    ],
+    "c": 0
+   },
+   {
+    "t": "DQ has a parts partnership listed under Equipment Support. Which company is it with?",
+    "a": "Parts Town",
+    "n": "",
+    "h": "",
+    "o": [
+     "Parts Town",
+     "Grainger",
+     "Restaurant Depot"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Which company makes the fryer oil test kit the Hub has directions for?",
+    "a": "3M",
+    "n": "",
+    "h": "",
+    "o": [
+     "Ecolab",
+     "Pitco",
+     "3M"
+    ],
+    "c": 2
+   }
+  ]
+ },
+ {
+  "name": "Technology",
+  "letter": "T",
+  "blurb": "ITP, POS, digital ordering and signage",
+  "qs": [
+   {
+    "t": "DQ's restaurant tech system goes by ITP. What does ITP stand for?",
+    "a": "Integrated Technology Platform",
+    "n": "",
+    "h": "",
+    "o": [
+     "Integrated Technology Platform",
+     "Interactive Training Portal",
+     "In-store Transaction Processor"
+    ],
+    "c": 0
+   },
+   {
+    "t": "The Hub calls one ITP system the 'heart' of ITP. Which one?",
+    "a": "PAR POS",
+    "n": "Also called PAR Brink.",
+    "h": "Accept PAR or PAR Brink.",
+    "o": [
+     "Punchh",
+     "Olo",
+     "PAR POS"
+    ],
+    "c": 2
+   },
+   {
+    "t": "What platform is the DQ mobile app built on?",
+    "a": "Olo",
+    "n": "",
+    "h": "",
+    "o": [
+     "Acumera",
+     "Punchh",
+     "Olo"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Which ITP partner lets fans earn loyalty points when they spend money?",
+    "a": "Punchh",
+    "n": "",
+    "h": "",
+    "o": [
+     "Fiserv",
+     "Verifone",
+     "Punchh"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Which company provides the firewall device that protects a restaurant's internet data under ITP?",
+    "a": "Acumera",
+    "n": "Formerly Netsurion.",
+    "h": "",
+    "o": [
+     "Cisco",
+     "Norton",
+     "Acumera"
+    ],
+    "c": 2
+   },
+   {
+    "t": "Which ITP tool suggests a warehouse order based on what the store used in the past?",
+    "a": "PAR OPS",
+    "n": "Also known as Data Central.",
+    "h": "",
+    "o": [
+     "Olo",
+     "PAR OPS",
+     "Punchh"
+    ],
+    "c": 1
+   },
+   {
+    "t": "In the US, which company processes credit, debit and gift card payments for ITP stores?",
+    "a": "Fiserv",
+    "n": "",
+    "h": "",
+    "o": [
+     "Square",
+     "Fiserv",
+     "Stripe"
+    ],
+    "c": 1
+   },
+   {
+    "t": "DQ stopped menu support for POSi registers on what date?",
+    "a": "January 1, 2024",
+    "n": "",
+    "h": "",
+    "o": [
+     "January 1, 2026",
+     "January 1, 2024",
+     "January 1, 2022"
+    ],
+    "c": 1
+   },
+   {
+    "t": "DQ is switching digital menu board vendors away from Cineplex Digital Media. Which company is replacing it?",
+    "a": "Creative Realities (CRI)",
+    "n": "",
+    "h": "",
+    "o": [
+     "Creative Realities",
+     "Watchfire",
+     "Daktronics"
+    ],
+    "c": 0
+   },
+   {
+    "t": "What shape does DQ recommend for an outdoor digital reader board?",
+    "a": "1 high by 2 wide",
+    "n": "For example, 48 by 96.",
+    "h": "",
+    "o": [
+     "1 high by 2 wide",
+     "Tall (2 high by 1 wide)",
+     "Square (1 by 1)"
+    ],
+    "c": 0
+   },
+   {
+    "t": "Stores using Daktronics reader boards can now find their quarterly content inside which software?",
+    "a": "Venus Control Suite",
+    "n": "",
+    "h": "",
+    "o": [
+     "Venus Control Suite",
+     "PAR OPS",
+     "Brand Source Studio"
+    ],
+    "c": 0
+   }
+  ]
+ }
+]

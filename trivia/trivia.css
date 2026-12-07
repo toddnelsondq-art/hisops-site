@@ -1,0 +1,54 @@
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#FFF8F0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1F1A17;-webkit-text-size-adjust:100%}
+button,input{font-family:inherit}
+button{cursor:pointer}
+.app{max-width:560px;min-height:100%;margin:0 auto;display:flex;flex-direction:column}
+.top{background:#C8102E;color:#FFFFFF;padding:calc(20px + env(safe-area-inset-top)) 20px 18px;position:sticky;top:0;z-index:1}
+.top-row{display:flex;align-items:center;gap:12px;min-height:44px}
+.back{width:44px;height:44px;border:0;border-radius:22px;background:rgba(255,255,255,0.18);color:#FFFFFF;font-size:22px;line-height:1;flex-shrink:0}
+.titles{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.kicker{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
+h1{margin:0;font-size:26px;line-height:1.1;font-weight:800}
+.body{flex:1;padding:20px 20px calc(24px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:14px}
+.lead{margin:0;font-size:16px;line-height:1.4;color:#4A413B}
+.hint{margin:0;font-size:14px;line-height:1.4;color:#5C524A}
+.cat{text-align:left;background:#FFFFFF;border:2px solid #E6D9CB;border-radius:16px;padding:18px;display:flex;align-items:center;gap:14px;min-height:92px;width:100%;color:inherit}
+.letter{width:52px;height:52px;border-radius:26px;background:#C8102E;color:#FFFFFF;font-weight:800;font-size:22px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.cat-text{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+.cat-name{font-size:20px;font-weight:800}
+.cat-blurb{font-size:14px;color:#5C524A;line-height:1.3}
+.cat-count{font-size:12px;font-weight:700;color:#C8102E}
+.question{background:#FFFFFF;border:2px solid #E6D9CB;border-radius:16px;padding:20px;font-size:19px;line-height:1.45;font-weight:600}
+.option{text-align:left;min-height:56px;padding:12px 16px;border-radius:12px;font-size:17px;font-weight:600;color:#1F1A17;display:flex;justify-content:space-between;gap:10px;align-items:center;background:#FFFFFF;border:2px solid #D9CFC4;width:100%}
+.option .mark{font-size:13px;font-weight:800;flex-shrink:0}
+.option.selected{background:#FDECEE;border-color:#C8102E}
+.option.selected .mark{color:#8C0B20}
+.option.right{background:#E3F4E6;border-color:#1E7B34}
+.option.right .mark{color:#14551F}
+.option.wrong{background:#FBE4E4;border-color:#B3261E}
+.option.wrong .mark{color:#8C1A14}
+.primary{height:56px;border:0;border-radius:12px;background:#C8102E;color:#FFFFFF;font-size:18px;font-weight:800;width:100%}
+.primary:disabled{background:#6F655D;cursor:default}
+.link{height:48px;border:0;background:transparent;color:#C8102E;font-size:15px;font-weight:700;text-decoration:underline}
+.result{border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px;border:2px solid}
+.result.good{background:#E3F4E6;border-color:#1E7B34}
+.result.bad{background:#FBE4E4;border-color:#B3261E}
+.result.reveal{background:#FFF1C9;border-color:#E3B93C}
+.result-title{font-size:20px;font-weight:800}
+.result.good .result-title{color:#14551F}
+.result.bad .result-title{color:#8C1A14}
+.result-label{font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#6B4E00}
+.result-answer{font-size:17px;font-weight:700;line-height:1.3}
+.result.reveal .result-answer{font-size:20px;font-weight:800}
+.result-note{font-size:14px;line-height:1.4;color:#4A413B}
+.result-note.strong{font-weight:700}
+.mode{display:flex;background:#FFFFFF;border:2px solid #E6D9CB;border-radius:12px;padding:4px;gap:4px}
+.mode button{flex:1;min-height:44px;border:0;border-radius:8px;background:transparent;font-size:15px;font-weight:700;color:#5C524A}
+.mode button[aria-pressed="true"]{background:#C8102E;color:#FFFFFF}
+.gate{display:flex;flex-direction:column;gap:12px}
+.gate label{font-size:15px;font-weight:700}
+.gate input{height:56px;border:2px solid #D9CFC4;border-radius:12px;padding:0 16px;font-size:18px;background:#FFFFFF;color:#1F1A17;width:100%}
+.gate input:focus{outline:none;border-color:#C8102E}
+.error{margin:0;font-size:15px;font-weight:700;color:#8C1A14}
+.small-link{align-self:center;border:0;background:transparent;color:#5C524A;font-size:13px;text-decoration:underline;padding:12px}
