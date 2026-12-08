@@ -52,3 +52,12 @@ h1{margin:0;font-size:26px;line-height:1.1;font-weight:800}
 .gate input:focus{outline:none;border-color:#C8102E}
 .error{margin:0;font-size:15px;font-weight:700;color:#8C1A14}
 .small-link{align-self:center;border:0;background:transparent;color:#5C524A;font-size:13px;text-decoration:underline;padding:12px}
+.sound{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#FFFFFF;border:2px solid #E6D9CB;border-radius:12px;padding:8px 8px 8px 16px}
+.sound-label{font-size:15px;font-weight:700}
+.sound button{min-width:88px;min-height:44px;border:0;border-radius:8px;font-size:15px;font-weight:800;background:#E6D9CB;color:#4A413B}
+.sound button[aria-pressed="true"]{background:#1E7B34;color:#FFFFFF}
+.judge-label{margin:0;font-size:15px;font-weight:700;text-align:center}
+.judge{display:flex;gap:10px}
+.judge button{flex:1;height:64px;border:0;border-radius:12px;font-size:19px;font-weight:800;color:#FFFFFF}
+.judge .yes{background:#1E7B34}
+.judge .no{background:#B3261E}

@@ -15,6 +15,9 @@ A phone page for department visitors, shared by link plus one password.
 - Players: `trivia/`. The questions are only sent by the `trivia` function
   (`netlify/functions/trivia.mjs`, logic in `netlify/trivia-core.js`) when the
   password matches the `TRIVIA_PASSWORD` environment variable in Netlify.
+- Sounds: `trivia/sounds.js` makes the bell, clapping, cheering and buzzer in
+  the browser (no sound files). Players turn them on or off on the home screen;
+  in host mode the host taps Right or Wrong to play them.
 - Editor: `trivia/admin/`, unlocked by `TRIVIA_ADMIN_PASSWORD`. Add, edit,
   move and delete questions and categories; saves go live right away.
 - Storage: Netlify Blobs, store `trivia`, key `questions`. Each save also

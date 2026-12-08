@@ -13,10 +13,18 @@
   var kicker = document.getElementById('kicker');
   var headline = document.getElementById('headline');
 
+  var SOUND_KEY = 'dqTrivia.sound';
+
   var cats = [];
   var used = [];
-  var state = { view: 'loading', cat: 0, q: 0, picked: -1, done: false, error: '' };
+  var state = { view: 'loading', cat: 0, q: 0, picked: -1, done: false, judged: '', error: '' };
   var mode = readStore(MODE_KEY) === 'host' ? 'host' : 'choice';
+  var soundOn = readStore(SOUND_KEY) !== 'off';
+
+  function play(right) {
+    if (!soundOn || !window.TriviaSounds) return;
+    try { if (right) window.TriviaSounds.win(); else window.TriviaSounds.lose(); } catch (e) { /* no sound on this device */ }
+  }
 
   function readStore(key) {
     try { return localStorage.getItem(key); } catch (e) { return null; }
@@ -81,6 +89,7 @@
     state.q = pick;
     state.picked = -1;
     state.done = false;
+    state.judged = '';
     render();
     window.scrollTo(0, 0);
   }
@@ -122,6 +131,15 @@
     main.appendChild(el('div', { className: 'mode', role: 'group', 'aria-label': 'How to answer' }, [
       el('button', { type: 'button', 'aria-pressed': String(mode === 'choice'), text: 'Multiple choice', onclick: function () { setMode('choice'); } }),
       el('button', { type: 'button', 'aria-pressed': String(mode === 'host'), text: 'Host checks answer', onclick: function () { setMode('host'); } })
+    ]));
+    main.appendChild(el('div', { className: 'sound' }, [
+      el('span', { className: 'sound-label', text: 'Cheers and buzzer sounds' }),
+      el('button', { type: 'button', 'aria-pressed': String(soundOn), 'aria-label': 'Sounds', text: soundOn ? 'On' : 'Off', onclick: function () {
+        soundOn = !soundOn;
+        writeStore(SOUND_KEY, soundOn ? 'on' : 'off');
+        if (soundOn && window.TriviaSounds) { try { window.TriviaSounds.ding(); } catch (e) { /* no sound */ } }
+        render();
+      } })
     ]));
     main.appendChild(el('p', { className: 'lead', text: 'Pick a category to get your question.' }));
     cats.forEach(function (c, ci) {
@@ -175,6 +193,7 @@
         if (state.picked < 0) return;
         state.done = true;
         render();
+        play(state.picked === q.c);
       } }));
       return;
     }
@@ -194,13 +213,26 @@
       main.appendChild(el('button', { type: 'button', className: 'link', text: 'Give me a different question', onclick: function () { startCat(state.cat); } }));
       return;
     }
-    main.appendChild(el('div', { className: 'result reveal' }, [
+    var judged = state.judged;
+    main.appendChild(el('div', { className: 'result ' + (judged === 'right' ? 'good' : judged === 'wrong' ? 'bad' : 'reveal') }, [
+      judged ? el('div', { className: 'result-title', text: judged === 'right' ? 'Correct!' : 'Not quite' }) : null,
       el('div', { className: 'result-label', text: 'Answer' }),
       el('div', { className: 'result-answer', text: q.a }),
       q.n ? el('div', { className: 'result-note', text: q.n }) : null,
       q.h ? el('div', { className: 'result-note strong', text: 'Host note: ' + q.h }) : null
     ]));
+    main.appendChild(el('p', { className: 'judge-label', text: 'Did they get it?' }));
+    main.appendChild(el('div', { className: 'judge' }, [
+      el('button', { type: 'button', className: 'yes', text: '✓ Right', onclick: function () { judge('right'); } }),
+      el('button', { type: 'button', className: 'no', text: '✕ Wrong', onclick: function () { judge('wrong'); } })
+    ]));
     main.appendChild(el('button', { type: 'button', className: 'primary', text: 'Next person', onclick: goHome }));
+  }
+
+  function judge(result) {
+    state.judged = result;
+    render();
+    play(result === 'right');
   }
 
   function render() {
