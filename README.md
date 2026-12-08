@@ -11,9 +11,15 @@ Colors, font and logo match the HIS OPS app (`app/next/next.css` and
 ## DQ Hub Trivia (`/trivia/`)
 
 A phone page for department visitors, shared by link plus one password.
-The page is in `trivia/`; the questions are in `netlify/trivia_questions.json`
-and are only sent by the `trivia` function (`netlify/functions/trivia.js`)
-when the password matches the `TRIVIA_PASSWORD` environment variable in
-Netlify. `netlify.toml` blocks `/netlify/*` so the questions can't be read
-as a plain file. The same page also lives in the hismanagementops repo
-(`app/trivia/`, `data/trivia_questions.json`).
+
+- Players: `trivia/`. The questions are only sent by the `trivia` function
+  (`netlify/functions/trivia.mjs`, logic in `netlify/trivia-core.js`) when the
+  password matches the `TRIVIA_PASSWORD` environment variable in Netlify.
+- Editor: `trivia/admin/`, unlocked by `TRIVIA_ADMIN_PASSWORD`. Add, edit,
+  move and delete questions and categories; saves go live right away.
+- Storage: Netlify Blobs, store `trivia`, key `questions`. Each save also
+  keeps the set before it under `questions-previous`. Until the first save,
+  questions come from `netlify/trivia_questions.json` (the original set).
+- `netlify.toml` blocks `/netlify/*`, `/test/*` and `/node_modules/*` because
+  the whole repo is published.
+- Tests: `npm test`.

@@ -1,0 +1,15 @@
+{
+  "name": "hisops-site",
+  "private": true,
+  "description": "hisops.com: static company pages plus the DQ Hub Trivia function",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@netlify/blobs": "11.1.12"
+  }
+}

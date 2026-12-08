@@ -1,0 +1,28 @@
+.app{max-width:720px}
+.toast{position:sticky;top:0;z-index:2;margin:0;background:#14551F;color:#FFFFFF;font-weight:700;font-size:15px;padding:12px 20px}
+.toast.bad{background:#8C1A14}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row > *{flex:1 1 auto}
+.secondary{height:48px;border:2px solid #C8102E;border-radius:12px;background:#FFFFFF;color:#C8102E;font-size:16px;font-weight:800;padding:0 16px}
+.danger{height:48px;border:2px solid #B3261E;border-radius:12px;background:#FFFFFF;color:#8C1A14;font-size:16px;font-weight:800;padding:0 16px}
+.danger.solid{background:#B3261E;color:#FFFFFF}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label,.field .label{font-size:15px;font-weight:700}
+.field .help{font-size:13px;color:#5C524A}
+.field input[type=text],.field textarea,.field select{border:2px solid #D9CFC4;border-radius:12px;padding:12px 14px;font-size:17px;background:#FFFFFF;color:#1F1A17;width:100%;font-family:inherit}
+.field textarea{min-height:96px;resize:vertical;line-height:1.4}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:#C8102E}
+.choice{display:flex;gap:10px;align-items:center}
+.choice input[type=text]{flex:1}
+.choice label.correct{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;white-space:nowrap;min-height:44px;padding:0 6px;cursor:pointer}
+.choice input[type=radio]{width:22px;height:22px;accent-color:#1E7B34}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+.chip{flex:0 0 auto;min-height:44px;border:2px solid #E6D9CB;border-radius:22px;background:#FFFFFF;padding:0 16px;font-size:15px;font-weight:700;color:#4A413B}
+.chip[aria-pressed="true"]{background:#C8102E;border-color:#C8102E;color:#FFFFFF}
+.qitem{text-align:left;background:#FFFFFF;border:2px solid #E6D9CB;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;width:100%;color:inherit}
+.qitem .qt{font-size:16px;font-weight:600;line-height:1.35}
+.qitem .qa{font-size:14px;color:#14551F;font-weight:700}
+.section-title{margin:6px 0 0;font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:#5C524A;font-weight:800}
+.card{background:#FFFFFF;border:2px solid #E6D9CB;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:14px}
+.confirm{background:#FBE4E4;border:2px solid #B3261E;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px;font-weight:700;color:#8C1A14}
+.empty{margin:0;color:#5C524A;font-size:15px}
